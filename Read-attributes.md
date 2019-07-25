@@ -5,6 +5,15 @@ You just have to know the cluster id and attribute id. Or you use the built in m
 Here is an example to retrieve the manufacturer name from the basic cluster:
 
 ```cs
+ZigBeeNode node = _networkManager.GetNode(4711);
+string model = node.Endpoints.FirstOrDefault().Value
+                       .GetInputCluster(ZclBasicCluster.CLUSTER_ID))
+                       .GetManufacturerName(60); // caches value for 60 secods
+```
+
+Or in more detail:
+
+```cs
 var cluster = endpoint.GetInputCluster(ZclBasicCluster.CLUSTER_ID);
 if (cluster != null)
 {
