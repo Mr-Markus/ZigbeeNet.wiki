@@ -4,3 +4,4 @@ Welcome to the ZigBeeNet wiki!
 * [Supported devices](https://github.com/zigbeenet/ZigbeeNet/wiki/Supported-devices)
 * [NodeListener](https://github.com/zigbeenet/ZigbeeNet/wiki/NodeListener)
 * [CommandListener](https://github.com/zigbeenet/ZigbeeNet/wiki/CommandListener)
+* [DataStore](https://github.com/Mr-Markus/ZigbeeNet/wiki/DataStore)
