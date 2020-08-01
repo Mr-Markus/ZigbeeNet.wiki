@@ -11,6 +11,7 @@ See Issue [#47](https://github.com/zigbeenet/ZigbeeNet/issues/47) if you sucessf
 | Ikea            | Tradfri E27 lamp      | On/Off                         |
 | Osram           | Smart+ Plug           | On/Off                         |
 | Osram           | Smart+ Color LED      | On/Off, ColorControl           |
+| Xiaomi          | Aquara WSDCGQ11LM     | Temperature, Humidity          |
 
 ## Digi Xbee - Product Family: XB24C S2C - Function Set: ZIGBEE TH Reg - Firmware: 4060
 ### See also [related issue](https://github.com/zigbeenet/ZigbeeNet/issues/47#issuecomment-489969511)
