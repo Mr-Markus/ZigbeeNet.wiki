@@ -20,3 +20,12 @@ See Issue [#47](https://github.com/zigbeenet/ZigbeeNet/issues/47) if you sucessf
 | --------------- | --------------------- | -------------------------------|
 | Philips         | hue light bulb        | On/Off, Dimming, ColorControl  |
 
+## ConBee II
+### See also [related issue](https://github.com/zigbeenet/ZigbeeNet/issues/130)
+
+| Manufacturer        | Model                    | Clusters/Commands              |
+| ------------------- | ------------------------ | -------------------------------|
+| Ikea                | Tradfri E26 lamp         | On/Off, Level, ColorControl    |
+| Sinope              | Smart Dimmer             | On/Off, Level                  |
+| Philips Hue         | White Ambiance A19       | On/Off, Level, ColorControl    |
+| Sengled             | Smart LED Multicolor A19 | On/Off                         |
